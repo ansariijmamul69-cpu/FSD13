@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Nova | Digital Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Plus+Jakarta+Sans:wght@200;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #ffffff; --bg: #080808; }
+        body { background-color: var(--bg); color: white; font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+        .slide { height: 100vh; width: 100%; scroll-snap-align: start; position: relative; display: flex; align-items: center; overflow: hidden; border-bottom: 1px solid #111; }
+        .container-snap { height: 100vh; overflow-y: scroll; scroll-snap-type: y mandatory; scrollbar-width: none; }
+        .hero-text { font-family: 'Inter', sans-serif; font-weight: 900; line-height: 0.8; letter-spacing: -0.05em; }
+        
+        /* Premium Background Gradient */
+        .glow { position: absolute; width: 40vw; height: 40vw; background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, rgba(0,0,0,0) 70%); z-index: 1; pointer-events: none; }
+        
+        /* Reveal Animation */
+        .reveal { opacity: 0; transform: translateY(50px); transition: all 1s cubic-bezier(0.19, 1, 0.22, 1); }
+        .active .reveal { opacity: 1; transform: translateY(0); }
+        
+        /* Floating Gym Imagery Style */
+        .floating-img { position: absolute; right: 5%; width: 35%; height: 70%; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.2); opacity: 0.4; border-radius: 4px; transition: 1.5s ease; }
+        .active .floating-img { transform: scale(1.05); opacity: 0.6; }
+    </style>
+</head>
+<body>
+
+<div class="container-snap">
+    
+    <section class="slide px-10 md:px-24">
+        <div class="glow" style="top: -10%; left: -10%;"></div>
+        <div class="content z-10">
+            <p class="text-xs uppercase tracking-[0.5em] mb-8 text-gray-500 font-bold reveal">Iron Nova / Digital Forge</p>
+            <h1 class="hero-text text-[15vw] md:text-[12vw] uppercase reveal" style="transition-delay: 0.2s;">
+                IRON<br><span class="text-gray-800">NOVA</span>
+            </h1>
+            <p class="mt-10 max-w-lg text-gray-400 text-lg leading-relaxed reveal" style="transition-delay: 0.4s;">
+                Engineering digital dominance. We build high-tension websites that handle the heavy lifting of your business growth.
+            </p>
+        </div>
+        <div class="floating-img" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070');"></div>
+    </section>
+
+    <section class="slide px-10 md:px-24 bg-[#050505]">
+        <div class="content z-10 w-full">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="reveal">
+                    <h2 class="text-5xl font-bold mb-6 tracking-tight">The <span class="italic font-light">Physics</span> of Performance.</h2>
+                    <p class="text-gray-400 text-lg mb-8 font-light">Like a calculated training program, our development is data-driven. No guesswork. Just raw, optimized code that scales under pressure.</p>
+                    <div class="h-[1px] w-20 bg-white mb-8"></div>
+                    <ul class="space-y-4 font-mono text-xs uppercase tracking-widest text-gray-500">
+                        <li>01. High Load Capacity</li>
+                        <li>02. SEO Progressive Overload</li>
+                        <li>03. Conversion Mechanics</li>
+                    </ul>
+                </div>
+                <div class="relative reveal" style="transition-delay: 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=1974" class="rounded-lg grayscale brightness-75 border border-gray-900" alt="Gym">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide px-10 md:px-24">
+        <div class="content w-full">
+            <h2 class="text-sm uppercase tracking-widest text-gray-600 mb-20 reveal">Capabilities</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border-t border-gray-900">
+                <div class="py-16 border-b md:border-b-0 md:border-r border-gray-900 group hover:bg-white transition-all duration-500 cursor-pointer reveal" style="transition-delay: 0.1s;">
+                    <h3 class="text-2xl font-bold px-4 group-hover:text-black transition">Web Dev</h3>
+                    <p class="text-gray-500 px-4 mt-4 group-hover:text-gray-700 transition">Custom Next.js & React architectures.</p>
+                </div>
+                <div class="py-16 border-b md:border-b-0 md:border-r border-gray-900 group hover:bg-white transition-all duration-500 cursor-pointer reveal" style="transition-delay: 0.2s;">
+                    <h3 class="text-2xl font-bold px-4 group-hover:text-black transition">Marketing</h3>
+                    <p class="text-gray-500 px-4 mt-4 group-hover:text-gray-700 transition">Performance-led growth strategies.</p>
+                </div>
+                <div class="py-16 group hover:bg-white transition-all duration-500 cursor-pointer reveal" style="transition-delay: 0.3s;">
+                    <h3 class="text-2xl font-bold px-4 group-hover:text-black transition">Branding</h3>
+                    <p class="text-gray-500 px-4 mt-4 group-hover:text-gray-700 transition">Minimalist luxury visual systems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide px-10 md:px-24 bg-[#0a0a0a]">
+        <div class="grid md:grid-cols-12 gap-10 w-full items-center">
+            <div class="md:col-span-7 reveal">
+                <img src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?q=80&w=2080" class="grayscale contrast-125 rounded-sm" alt="Salon">
+            </div>
+            <div class="md:col-span-5 reveal" style="transition-delay: 0.4s;">
+                <h3 class="text-gray-600 uppercase text-xs tracking-widest mb-4 italic underline">Project 04 / Salon</h3>
+                <h2 class="text-5xl font-bold mb-6 uppercase tracking-tighter leading-none">Urban Groom <br> Salon</h2>
+                <p class="text-gray-400 mb-8 font-light italic">"A transformation in digital presence that matched the premium nature of the brand."</p>
+                <button class="px-8 py-3 border border-gray-700 text-xs uppercase tracking-widest hover:bg-white hover:text-black transition">Full Case Study</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide flex-col justify-center text-center px-10">
+        <div class="glow" style="bottom: -10%; right: -10%;"></div>
+        <div class="reveal">
+            <h2 class="hero-text text-[12vw] md:text-[10vw] uppercase mb-10">Let's <span class="text-gray-800">Build.</span></h2>
+            <a href="mailto:hello@ironnova.com" class="text-2xl md:text-4xl font-light hover:text-gray-500 transition-colors border-b border-gray-800 pb-2">hello@ironnova.agency</a>
+            <div class="mt-24 flex justify-center gap-12 text-[10px] uppercase tracking-[0.4em] text-gray-700 font-bold">
+                <a href="#" class="hover:text-white transition">Instagram</a>
+                <a href="#" class="hover:text-white transition">LinkedIn</a>
+                <a href="#" class="hover:text-white transition">Bhopal</a>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    const observerOptions = { threshold: 0.5 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.slide').forEach(section => {
+        observer.observe(section);
+    });
+</script>
+
+</body>
+</html>

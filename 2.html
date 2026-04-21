@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Iron Nova | Cafe Digital Growth Pitch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark: #0F0F0F;
+            --glass: rgba(255, 255, 255, 0.05);
+            --accent: #FF4D00; /* Sunset Orange for Cafe Vibe */
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: var(--dark); color: #fff; overflow-x: hidden; }
+        
+        .slide {
+            height: 100vh;
+            width: 100%;
+            padding: 80px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            page-break-after: always;
+            position: relative;
+            border-bottom: 1px solid #222;
+        }
+
+        /* Slide 1: Cover */
+        .cover { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; text-align: center; }
+        .logo-box { border: 2px solid var(--accent); display: inline-block; padding: 10px 20px; letter-spacing: 5px; font-weight: 600; margin-bottom: 30px; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 4.5rem; line-height: 1.2; margin-bottom: 20px; }
+        .highlight { color: var(--accent); }
+
+        /* Slide 2: The Problem */
+        .problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .stat-card { background: var(--glass); padding: 30px; border-radius: 15px; border: 1px solid #333; margin-bottom: 20px; }
+        .stat-card h3 { color: var(--accent); font-size: 2rem; margin-bottom: 5px; }
+
+        /* Slide 3: Solutions */
+        .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .service-card { background: #1a1a1a; padding: 40px 20px; border-radius: 10px; text-align: center; transition: 0.3s; }
+        .service-card:hover { transform: translateY(-10px); background: #222; border: 1px solid var(--accent); }
+        .icon { font-size: 3rem; margin-bottom: 20px; }
+
+        /* Slide 4: Photography/Visuals */
+        .visual-demo { background: #fff; color: #000; flex-direction: row; gap: 50px; }
+        .image-box { width: 50%; height: 60vh; background: #eee; border-radius: 20px; overflow: hidden; }
+        .content-box { width: 50%; }
+
+        /* Footer */
+        .footer-info { position: absolute; bottom: 40px; font-size: 0.9rem; opacity: 0.5; width: 80%; display: flex; justify-content: space-between; }
+
+        @media print { .slide { height: 100vh; } }
+    </style>
+</head>
+<body>
+
+    <section class="slide cover">
+        <div class="logo-box">IRON NOVA</div>
+        <h1>YOUR CAFE DESERVES A<br><span class="highlight">DIGITAL MASTERPIECE.</span></h1>
+        <p>Premium Web Dev & Content for Bhopal's Finest Cafes.</p>
+    </section>
+
+    <section class="slide">
+        <div class="problem-grid">
+            <div>
+                <h2 style="font-family: 'Playfair Display'; font-size: 3rem; margin-bottom: 20px;">Don't let your vibe stay <span class="highlight">invisible.</span></h2>
+                <p style="color: #bbb;">Most customers in Bhopal check Instagram and Websites before deciding where to eat. If your site looks old, they assume your food is too.</p>
+            </div>
+            <div>
+                <div class="stat-card">
+                    <h3>70%</h3>
+                    <p>of diners look at the menu online before visiting.</p>
+                </div>
+                <div class="stat-card" style="margin-left: 40px;">
+                    <h3>3 Sec</h3>
+                    <p>is all you have to grab attention online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide">
+        <h2 style="text-align: center; margin-bottom: 50px; font-family: 'Playfair Display'; font-size: 3rem;">Our <span class="highlight">Recipe</span> for Your Growth</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="icon">🍽️</div>
+                <h3>Digital Menu</h3>
+                <p>Lightning-fast QR menus that look stunning on every phone.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">📸</div>
+                <h3>Cinematic Vibe</h3>
+                <p>High-quality reels and minimalist web layouts that showcase your cafe's interior.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">📍</div>
+                <h3>Local SEO</h3>
+                <p>We make sure you appear #1 when people search "Best Cafe in Bhopal".</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide" style="background: #000;">
+        <div class="problem-grid">
+            <div style="background: #111; height: 70vh; border-radius: 30px; display: flex; align-items: center; justify-content: center; border: 1px dashed #444;">
+                <p style="color: #666;">[ Your Minimalist Web Design Mockup Here ]</p>
+            </div>
+            <div>
+                <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem; margin-bottom: 20px;">The <span class="highlight">Minimal-Tech</span> Aesthetic.</h2>
+                <p>We use ultra-clean coding and Canva-inspired minimal design to ensure your branding feels premium and high-end.</p>
+                <ul style="margin-top: 20px; list-style: none;">
+                    <li style="margin-bottom: 10px;">✔ Fast Loading (No lag)</li>
+                    <li style="margin-bottom: 10px;">✔ Mobile-First Design</li>
+                    <li style="margin-bottom: 10px;">✔ Direct WhatsApp Booking Integration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="slide" style="text-align: center;">
+        <h1 style="font-size: 5rem;">LET'S <span class="highlight">BREW</span> SOMETHING NEW.</h1>
+        <p style="font-size: 1.5rem; margin-bottom: 40px;">Ready for a free digital audit of your cafe?</p>
+        <div style="font-weight: 600; letter-spacing: 2px;">
+            IRON NOVA | BHOPAL<br>
+            hello@ironnova.com | +91 XXXXX XXXXX
+        </div>
+        <div class="footer-info">
+            <span>Bhopal, MP | 2026</span>
+            <span>Iron Nova Agency</span>
+        </div>
+    </section>
+
+</body>
+</html>
